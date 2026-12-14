@@ -2,12 +2,14 @@
 
 | | | |
 |---|---|---|
+| [**judgelab**](https://github.com/mturk24/judgelab) <br /> ★⁠ ⁠0 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Aggregate and audit labels from LLM judges and human annotators: Dawid-Skene, CROWDLAB, position bias ⚖️ |
 | [**harbor⁠-⁠framework⁠/⁠terminal⁠-⁠bench⁠-⁠science**](https://github.com/harbor-framework/terminal-bench-science) <br /> ★⁠ ⁠1k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Evaluating AI agents on research workflows across scientific domains (contributed biology tasks) 🧪 |
 
 <h3 align="center">Data-Centric AI & Trustworthy LLMs</h3>
 
 | | | |
 |---|---|---|
+| [**cleantune**](https://github.com/mturk24/cleantune) <br /> ★⁠ ⁠0 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Confident learning for fine-tuning data: find flipped and noisy labels before you train 🧹 |
 | [**cleanlab⁠/⁠cleanlab**](https://github.com/cleanlab/cleanlab) <br /> ★⁠ ⁠11.8k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. |
 | [**cleanlab⁠/⁠cleanlab⁠-⁠tlm**](https://github.com/cleanlab/cleanlab-tlm) <br /> ★⁠ ⁠24 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Python client for Cleanlab's Trustworthy Language Model 🛡️ |
 | [**cleanlab⁠/⁠cleanlab⁠-⁠studio**](https://github.com/cleanlab/cleanlab-studio) <br /> ★⁠ ⁠32 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Client interface to Cleanlab Studio 🧼 |

@@ -2,9 +2,11 @@
 # A bare name means mturk24/<name>; a "desc" overrides the GitHub description.
 SECTIONS = [
     ("Evals & Alignment", [
+        {"repo": "judgelab", "desc": "Aggregate and audit labels from LLM judges and human annotators: Dawid-Skene, CROWDLAB, position bias ⚖️"},
         {"repo": "harbor-framework/terminal-bench-science", "desc": "Evaluating AI agents on research workflows across scientific domains (contributed biology tasks) 🧪"},
     ]),
     ("Data-Centric AI & Trustworthy LLMs", [
+        {"repo": "cleantune", "desc": "Confident learning for fine-tuning data: find flipped and noisy labels before you train 🧹"},
         {"repo": "cleanlab/cleanlab"},
         {"repo": "cleanlab/cleanlab-tlm", "desc": "Python client for Cleanlab's Trustworthy Language Model 🛡️"},
         {"repo": "cleanlab/cleanlab-studio", "desc": "Client interface to Cleanlab Studio 🧼"},
