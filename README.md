@@ -3,7 +3,7 @@
 | | | |
 |---|---|---|
 | [**judgelab**](https://github.com/mturk24/judgelab) <br /> ★⁠ ⁠1 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Aggregate and audit labels from LLM judges and human annotators: Dawid-Skene, CROWDLAB, position bias ⚖️ |
-| [**harbor⁠-⁠framework⁠/⁠terminal⁠-⁠bench⁠-⁠science**](https://github.com/harbor-framework/terminal-bench-science) <br /> ★⁠ ⁠1k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Evaluating AI agents on research workflows across scientific domains (contributed biology tasks) 🧪 |
+| [**harbor⁠-⁠framework⁠/⁠terminal⁠-⁠bench⁠-⁠science**](https://github.com/harbor-framework/terminal-bench-science) <br /> ★⁠ ⁠1.1k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Evaluating AI agents on research workflows across scientific domains (contributed biology tasks) 🧪 |
 
 <h3 align="center">Data-Centric AI & Trustworthy LLMs</h3>
 
