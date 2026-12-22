@@ -22,7 +22,7 @@
 | | | |
 |---|---|---|
 | [**ccurme⁠/⁠yolopandas**](https://github.com/ccurme/yolopandas) <br /> ★⁠ ⁠203 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Interact with pandas objects via LLMs 🐼 |
-| [**run⁠-⁠llama⁠/⁠llama_index**](https://github.com/run-llama/llama_index) <br /> ★⁠ ⁠53.3k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | LlamaIndex is the document processing platform for AI |
+| [**run⁠-⁠llama⁠/⁠llama_index**](https://github.com/run-llama/llama_index) <br /> ★⁠ ⁠53.4k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | LlamaIndex is the document processing platform for AI |
 | [**langroid⁠/⁠langroid**](https://github.com/langroid/langroid) <br /> ★⁠ ⁠4.2k | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Harness LLMs with Multi-Agent Programming |
 | [**pinecone⁠-⁠io⁠/⁠examples**](https://github.com/pinecone-io/examples) <br /> ★⁠ ⁠3k | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) | Jupyter Notebooks to help you get hands-on with Pinecone vector databases |
 
