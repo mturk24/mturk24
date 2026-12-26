@@ -14,7 +14,7 @@
 | [**cleanlab⁠/⁠cleanlab⁠-⁠tlm**](https://github.com/cleanlab/cleanlab-tlm) <br /> ★⁠ ⁠24 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Python client for Cleanlab's Trustworthy Language Model 🛡️ |
 | [**cleanlab⁠/⁠cleanlab⁠-⁠studio**](https://github.com/cleanlab/cleanlab-studio) <br /> ★⁠ ⁠32 | ![Python](https://img.shields.io/badge/python-%233670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | Client interface to Cleanlab Studio 🧼 |
 | [**cleanlab⁠/⁠cleanlab⁠-⁠tools**](https://github.com/cleanlab/cleanlab-tools) <br /> ★⁠ ⁠22 | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) | Cookbooks showcasing applications of Cleanlab 📓 |
-| [**cleanlab⁠/⁠examples**](https://github.com/cleanlab/examples) <br /> ★⁠ ⁠136 | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) | Notebooks demonstrating example applications of cleanlab 📒 |
+| [**cleanlab⁠/⁠examples**](https://github.com/cleanlab/examples) <br /> ★⁠ ⁠135 | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) | Notebooks demonstrating example applications of cleanlab 📒 |
 | [**dcai⁠-⁠course⁠/⁠dcai⁠-⁠course**](https://github.com/dcai-course/dcai-course) <br /> ★⁠ ⁠110 | ![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) | Introduction to Data-Centric AI, MIT IAP 2024 🤖 |
 
 <h3 align="center">LLM Tooling</h3>
